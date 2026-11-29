@@ -1,0 +1,5 @@
+id_inscricao;data_inscricao;id_aluno;matricula;nome_aluno;curso;semestre;status_matricula;atestado_valido;id_jogo;nome_jogo;sigla_jogo;periodo_jogo;local_jogo;status_jogo;id_modalidade;nome_modalidade;vagas_totais;vagas_ocupadas;status_inscricao
+ins-ext-1;2026-10-15;alu-3;202410012;Gabriel Mendes Castro;Educação Física;4;regular;true;jog-3;Copa Atléticas Integradas;CAI;Encerrado em Outubro/2026;Arena Municipal;encerrado;mod-9;Handebol;14;14;Confirmada
+ins-ext-2;2026-10-16;alu-6;202420340;Camila Fernandes Ribeiro;Administração;3;regular;true;jog-3;Copa Atléticas Integradas;CAI;Encerrado em Outubro/2026;Arena Municipal;encerrado;mod-9;Handebol;14;14;Confirmada
+ins-ext-3;2026-11-10;alu-4;202110994;Mariana Duarte Souza;Engenharia Civil;10;regular;false;jog-1;JUBs 2026 - Fase Estadual;JUBs-Estadual;20/11 a 28/11/2026;Complexo Esportivo Universitário (CEU);aberto;mod-4;Natação 50m Livre;20;14;Confirmada
+ins-ext-4;2026-11-12;alu-5;202320771;Rodrigo Fontes Nogueira;Direito;5;trancado;true;jog-2;InterBixos 2026;INTERBIXOS;05/12 a 08/12/2026;Ginásio Poliesportivo Central;aberto;mod-6;Queimada (Dodgeball);20;8;Cancelada

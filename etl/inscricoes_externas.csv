@@ -1,5 +1,16 @@
-id_inscricao;data_inscricao;id_aluno;matricula;nome_aluno;curso;semestre;status_matricula;atestado_valido;id_jogo;nome_jogo;sigla_jogo;periodo_jogo;local_jogo;status_jogo;id_modalidade;nome_modalidade;vagas_totais;vagas_ocupadas;status_inscricao
-ins-ext-1;2026-10-15;alu-3;202410012;Gabriel Mendes Castro;Educação Física;4;regular;true;jog-3;Copa Atléticas Integradas;CAI;Encerrado em Outubro/2026;Arena Municipal;encerrado;mod-9;Handebol;14;14;Confirmada
-ins-ext-2;2026-10-16;alu-6;202420340;Camila Fernandes Ribeiro;Administração;3;regular;true;jog-3;Copa Atléticas Integradas;CAI;Encerrado em Outubro/2026;Arena Municipal;encerrado;mod-9;Handebol;14;14;Confirmada
-ins-ext-3;2026-11-10;alu-4;202110994;Mariana Duarte Souza;Engenharia Civil;10;regular;false;jog-1;JUBs 2026 - Fase Estadual;JUBs-Estadual;20/11 a 28/11/2026;Complexo Esportivo Universitário (CEU);aberto;mod-4;Natação 50m Livre;20;14;Confirmada
-ins-ext-4;2026-11-12;alu-5;202320771;Rodrigo Fontes Nogueira;Direito;5;trancado;true;jog-2;InterBixos 2026;INTERBIXOS;05/12 a 08/12/2026;Ginásio Poliesportivo Central;aberto;mod-6;Queimada (Dodgeball);20;8;Cancelada
+id_inscricao,data_inscricao,id_aluno_origem,aluno_matricula,aluno_nome,aluno_curso,id_jogo_origem,jogo_sigla,id_modalidade_origem,modalidade_nome,status,obs,fonte_origem
+ins-ext-001,2026-03-10,alu-1,20230001001,Lucas Almeida,Ciência da Computação,jogo-1,JIUFS-2026,mod-1,Futsal Masculino,Confirmada,Camisa 10 - Titular,CSV_Externo
+ins-ext-002,2026-03-12,alu-2,20230001002,Mariana Souza,Medicina,jogo-1,JIUFS-2026,mod-2,Vôlei Feminino,Confirmada,Levantadora,CSV_Externo
+ins-ext-003,2026-03-15,alu-3,20220004510,Rafael Santos,Educação Física,jogo-1,JIUFS-2026,mod-3,Atletismo 100m,Confirmada,Atestado entregue impresso,CSV_Externo
+ins-ext-004,2026-04-02,alu-4,20240002188,Beatriz Lima,Engenharia Civil,jogo-1,JIUFS-2026,mod-4,Xadrez,Confirmada,Categoria absoluto,CSV_Externo
+ins-ext-005,2026-04-08,alu-5,20230003321,Pedro Henrique,Direito,jogo-1,JIUFS-2026,mod-5,Basquete Masculino,Confirmada,Ala-armador,CSV_Externo
+ins-ext-006,2026-04-14,alu-6,20210008940,Camila Ferreira,Administração,jogo-1,JIUFS-2026,mod-6,Natação 50m Livre,Pendente,Aguardando validação de atestado,CSV_Externo
+ins-ext-007,2026-05-05,alu-1,20230001001,Lucas Almeida,Ciência da Computação,jogo-1,JIUFS-2026,mod-4,Xadrez,Confirmada,Inscrição externa secretaria,CSV_Externo
+ins-ext-008,2026-05-19,alu-7,20240005120,Gabriel Oliveira,Ciência da Computação,jogo-1,JIUFS-2026,mod-7,Tênis de Mesa,Confirmada,Individual masculino,CSV_Externo
+ins-ext-009,2026-08-11,alu-8,20220007732,Juliana Costa,Educação Física,jogo-2,INTER-UFS,mod-8,Handebol Feminino,Confirmada,Capitã da equipe,CSV_Externo
+ins-ext-010,2026-08-18,alu-3,20220004510,Rafael Santos,Educação Física,jogo-2,INTER-UFS,mod-1,Futsal Masculino,Confirmada,Goleiro,CSV_Externo
+ins-ext-011,2026-09-03,alu-9,20250001190,Fernanda Rocha,Medicina,jogo-2,INTER-UFS,mod-2,Vôlei Feminino,Cancelada,Desistência por choque de horário,CSV_Externo
+ins-ext-012,2026-09-14,alu-10,20230006405,Matheus Ribeiro,Engenharia Civil,jogo-2,INTER-UFS,mod-5,Basquete Masculino,Confirmada,Pivô - Camisa 14,CSV_Externo
+ins-ext-013,2026-10-06,alu-5,20230003321,Pedro Henrique,Direito,jogo-2,INTER-UFS,mod-7,Tênis de Mesa,Confirmada,Duplas mistas,CSV_Externo
+ins-ext-014,2026-10-15,alu-6,20210008940,Camila Ferreira,Administração,jogo-2,INTER-UFS,mod-6,Natação 50m Livre,Confirmada,Atestado regularizado,CSV_Externo
+ins-ext-015,2026-10-22,alu-7,20240005120,Gabriel Oliveira,Ciência da Computação,jogo-2,INTER-UFS,mod-3,Atletismo 100m,Confirmada,Planilha externa DAA,CSV_Externo

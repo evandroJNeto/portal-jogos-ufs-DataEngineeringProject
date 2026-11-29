@@ -1,0 +1,3 @@
+id_inscricao_origem,id_aluno_origem,id_jogo_origem,id_modalidade_origem,data_str,status_inscricao
+ins-1,alu-1,jog-1,mod-1,2026-11-01,Confirmada
+ins-2,alu-2,jog-1,mod-2,2026-11-02,Confirmada

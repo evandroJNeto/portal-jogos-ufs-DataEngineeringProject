@@ -61,11 +61,11 @@ ORDER BY m.taxa_ocupacao_pct DESC, inscricoes_consolidadas_dw DESC;
 
 -- 4. Comparativo de volume por fonte de origem (PostgreSQL vs. MongoDB vs. CSV)
 SELECT
-    f.fonte_origem,
+    f.fonte_dados,
     COUNT(*) AS total_inscricoes,
     ROUND(100.0 * COUNT(*) / SUM(COUNT(*)) OVER (), 2) AS percentual_total
 FROM fato_inscricao f
-GROUP BY f.fonte_origem
+GROUP BY f.fonte_dados
 ORDER BY total_inscricoes DESC;
 
 

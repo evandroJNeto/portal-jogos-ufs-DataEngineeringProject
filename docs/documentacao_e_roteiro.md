@@ -472,42 +472,18 @@ Escolha 3 ou 4 consultas para mostrar ao vivo no pgAdmin:
 
 ### Passo a passo
 
-| # | Ação | Resultado esperado |
-| :-: | :--- | :--- |
-| 1 | `node server.js` e abrir `http://localhost:3000/api/health` | JSON com `status: "ok"`, hora do PostgreSQL e contagem de alunos do Mongo |
-| 2 | Abrir `http://localhost:3000`, aba **Consultar Alunos** | Cards de alunos com status e atestado |
-| 3 | Filtrar por curso e buscar por nome/matrícula/CPF | Lista filtrada |
-| 4 | Aba **Jogos e Modalidades** | Vagas ocupadas/totais por modalidade |
-| 5 | Clicar em **+ Nova Inscrição** com um aluno **trancado** | Aviso vermelho: matrícula trancada |
-| 6 | Inscrever um aluno **regular** em uma modalidade | Redireciona para a aba de inscrições, contador +1 |
-| 7 | Voltar à aba **Jogos** | `vagasOcupadas` incrementada em 1 |
-| 8 | **Editar Obs** na inscrição | Observação atualizada |
-| 9 | **Cancelar** a inscrição | Linha removida, vaga devolvida |
-| 10 | Alternar para **MongoDB (EC2)** na barra superior | Mesma tela, dados do Mongo |
-| 11 | Repetir a inscrição no Mongo e tentar inscrever o mesmo aluno na mesma modalidade | Erro por índice único |
-| 12 | Hop GUI: executar `workflow_etl.hwf` | Dimensões e fato executados com sucesso |
-| 13 | pgAdmin: rodar consultas 1, 4, 5 e 8 | Tabelas de resultado |
-
-> 💡 **Plano B:** deixe prints das telas e dos resultados das consultas no slide, caso a conexão com a AWS falhe durante a apresentação.
-
----
-
-## 13. Perguntas prováveis da banca
-
-| Pergunta | Resposta sugerida |
-| :--- | :--- |
-| **Por que dois bancos (PG e Mongo)?** | Para comparar o modelo relacional e o de documentos e demonstrar integração de fontes heterogêneas via ETL. |
-| **Por que chaves substitutas no DW?** | As origens têm IDs em formatos diferentes. A chave substituta isola o DW de mudanças na origem e acelera os joins. |
-| **Como evitam overbooking?** | No PG, transação com `SELECT … FOR UPDATE` na modalidade. No Mongo, verificação antes do `$inc` (ponto de melhoria: tornar atômico). |
-| **Por que Star Schema e não Snowflake?** | Menos joins, consultas mais simples e rápidas, sem necessidade de normalização adicional para este volume. |
-| **Qual a granularidade da fato?** | Uma inscrição de um aluno em uma modalidade de um jogo em uma data. |
-| **A fato tem medidas?** | É uma *factless fact table*: a medida é a contagem de eventos. A ocupação é atributo de `dim_modalidade`. |
-| **O ETL é incremental?** | Não, a carga atual é completa. Evolução futura: carga incremental por data de inscrição. |
-| **O que acontece com datas fora de 2026?** | Ficariam sem correspondência em `dim_tempo`. Ampliar o `generate_series` resolve. |
-| **Como tratam nulos?** | `COALESCE` em `dim_aluno` para respeitar `NOT NULL`. |
-| **Qual a segurança das credenciais?** | Variáveis em `.env` (fora do Git). Melhoria: validar certificado SSL do RDS. |
-| **Como o ETL lida com `atestadoValido` vs `atestado_valido`?** | Padroniza para `atestado_valido` na `dim_aluno`. |
-
----
-
-*Documento gerado para o projeto **Project-Data-Enginering** (UFS). Revise os itens marcados com 🔎 e a seção 4 antes da entrega final.*
+|  #  | Ação                                                                              | Resultado esperado                                                        |
+| :-: | :-------------------------------------------------------------------------------- | :------------------------------------------------------------------------ |
+|  1  | `node server.js` e abrir `http://localhost:3000/api/health`                       | JSON com `status: "ok"`, hora do PostgreSQL e contagem de alunos do Mongo |
+|  2  | Abrir `http://localhost:3000`, aba **Consultar Alunos**                           | Cards de alunos com status e atestado                                     |
+|  3  | Filtrar por curso e buscar por nome/matrícula/CPF                                 | Lista filtrada                                                            |
+|  4  | Aba **Jogos e Modalidades**                                                       | Vagas ocupadas/totais por modalidade                                      |
+|  5  | Clicar em **+ Nova Inscrição** com um aluno **trancado**                          | Aviso vermelho: matrícula trancada                                        |
+|  6  | Inscrever um aluno **regular** em uma modalidade                                  | Redireciona para a aba de inscrições, contador +1                         |
+|  7  | Voltar à aba **Jogos**                                                            | `vagasOcupadas` incrementada em 1                                         |
+|  8  | **Editar Obs** na inscrição                                                       | Observação atualizada                                                     |
+|  9  | **Cancelar** a inscrição                                                          | Linha removida, vaga devolvida                                            |
+| 10  | Alternar para **MongoDB (EC2)** na barra superior                                 | Mesma tela, dados do Mongo                                                |
+| 11  | Repetir a inscrição no Mongo e tentar inscrever o mesmo aluno na mesma modalidade | Erro por índice único                                                     |
+| 12  | Hop GUI: executar `workflow_etl.hwf`                                              | Dimensões e fato executados com sucesso                                   |
+| 13  | pgAdmin: rodar consultas 1, 4, 5 e 8                                              | Tabelas de resultado                                                      |
